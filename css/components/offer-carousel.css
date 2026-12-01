@@ -90,7 +90,7 @@
   right: 16px;
 }
 
-.offer-carousel__arrow i {
+.offer-carousel__arrow .icon-svg {
   font-size: 18px;
   line-height: 1;
 }

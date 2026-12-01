@@ -26,7 +26,7 @@
   color: red;
 }
 
-.social-links__item i {
+.social-links__item .icon-svg {
   font-size: 1.125rem;
   line-height: 1;
 }
