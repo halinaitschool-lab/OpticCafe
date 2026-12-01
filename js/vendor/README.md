@@ -7,14 +7,14 @@ Local copies of third-party scripts for **Optic Café**. All run offline from th
 | Order | File | Role |
 |------:|------|------|
 | 1 | `document-init.js` | Adds `w-mod-js` / `w-mod-touch` on `<html>` |
-| 2 | `webfont.js` | Google Web Font Loader 1.6.26 |
-| 3 | `webfont-config.js` | `WebFont.load({ google: { families: [...] } })` |
-| 4 | `jquery.min.js` | Required by scroll-motion runtime |
-| 5 | `scroll-motion.js` | Scroll interactions (`data-w-id`), menu, hovers (exposes `window.SiteMotion`) |
-| 6 | `gsap.min.js` | GSAP 3.12.7 (homepage only) |
-| 7 | `horizontal-loop.js` | Carousel loop helper (homepage only) |
+| 2 | `jquery.min.js` | Required by scroll-motion runtime |
+| 3 | `scroll-motion.js` | Scroll interactions (`data-w-id`), menu, hovers (exposes `window.SiteMotion`) |
+| 4 | `gsap.min.js` | GSAP 3.12.7 (homepage only) |
+| 5 | `horizontal-loop.js` | Carousel loop helper (homepage only) |
 
-Homepage (`index.html`) loads rows 1–7; project pages load 1–5 plus `js/main.js`.
+Homepage (`index.html`) loads rows 1–5; project pages load 1–3 plus `js/main.js`.
+
+Google Fonts (Antonio, Poppins) are loaded non-blocking via `<link>` tags in each page `<head>`.
 
 ## Updating scroll-motion.js
 

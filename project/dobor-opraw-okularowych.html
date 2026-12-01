@@ -60,6 +60,11 @@
     <link rel="manifest" href="../site.webmanifest" />
     <meta name="theme-color" content="#000000" />
     <link rel="apple-touch-icon" href="../images/logo_optic_cafe.jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Antonio:wght@300;400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@300;400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Antonio:wght@300;400;500;600;700&amp;family=Poppins:wght@300;400;500;600;700&amp;display=swap" /></noscript>
     <link rel="stylesheet" href="../css/main.css" />
     <script type="application/ld+json">
       {
@@ -77,8 +82,6 @@
       }
     </script>
     <script src="../js/vendor/document-init.js"></script>
-    <script src="../js/vendor/webfont.js"></script>
-    <script src="../js/vendor/webfont-config.js"></script>
   </head>
   <body>
     <div data-w-id="7324ef19-65f7-b38b-985c-c8351548d77a" class="page page-track-1">
@@ -89,19 +92,21 @@
               <div class="single-hero-bg-block-1"></div>
               <div class="single-hero-bg-block-2">
                 <picture>
+                  <source type="image/avif" media="(max-width: 767px)" srcset="../images/5.avif" />
                   <source
                     media="(max-width: 767px)"
                     srcset="../images/5.jpg"
                   />
+                  <source type="image/avif" media="(max-width: 991px)" srcset="../images/tablet/5_stylizacja.avif" />
                   <source
                     media="(max-width: 991px)"
                     srcset="../images/tablet/5_stylizacja.jpg"
                   />
+                  <source type="image/avif" srcset="../images/tablet/5_stylizacja.avif" />
                   <img
                     src="../images/tablet/5_stylizacja.jpg"
                     alt="Indywidualny dobór opraw okularowych"
-                    class="single-hero-background-image"
-                  />
+                    class="single-hero-background-image" fetchpriority="high" decoding="async" width="1200" height="764" />
                 </picture>
               </div>
             </div>
@@ -116,8 +121,7 @@
                       ><img
                         src="../images/logo_optic_cafe.jpeg"
                         alt="Logo Optic Café"
-                        class="image"
-                    /></a>
+                        class="image" decoding="async" width="399" height="536" /></a>
                     <div class="div-block-2">
                       <div class="single-hero-text-2">
                         W Optic Café projektujemy okulary jako indywidualne rozwiązania, szyte na
@@ -189,11 +193,13 @@
                 estetyką.
               </p>
             </div>
-            <img
-              src="../images/5stylizacja.jpg"
-              alt="Indywidualny dobór opraw okularowych"
-              class="single-image"
-            />
+            <picture class="img-avif">
+              <source type="image/avif" srcset="../images/5stylizacja.avif" />
+              <img
+                src="../images/5stylizacja.jpg"
+                alt="Indywidualny dobór opraw okularowych"
+                class="single-image" loading="lazy" decoding="async" width="1600" height="882" />
+            </picture>
           </div>
           <div class="single-inner-block">
             <div class="single-hero-text-2">Wsparcie specjalistów</div>
