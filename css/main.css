@@ -16,10 +16,6 @@ picture.work-image {
   display: block;
 }
 
-/* AVIF wrapper around bare <img>: keeps the img as the layout child. */
-picture.img-avif {
-  display: contents;
-}
 
 /* Logos carry width/height attributes for CLS; let CSS width drive size. */
 .hero-icon {
