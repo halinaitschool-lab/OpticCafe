@@ -2161,8 +2161,7 @@ h6 {
 }
 
 .navbar-link:hover {
-  opacity: .55;
-  color: red;
+  color: var(--color-gold, #aa7a3c);
 }
 
 .navbar-link.first.w--current {
@@ -2171,7 +2170,7 @@ h6 {
 }
 
 .navbar-link.first.w--current:hover {
-  color: red;
+  color: var(--color-gold, #aa7a3c);
 }
 
 .button-primary {
@@ -2980,8 +2979,7 @@ h6 {
 }
 
 .footer-link:hover {
-  opacity: .55;
-  color: red;
+  color: var(--color-gold, #aa7a3c);
 }
 
 .footer-flex-2 {

@@ -5,7 +5,7 @@ export const SITE = {
   name: 'Optic Café',
   legalName: 'Salon optyczny Optic Cafe Olaf Tabaczyński',
   description:
-    'Salon optyczny w centrum Poznania. Badania wzroku, terapia widzenia, dobór opraw i soczewek okularowych. Umów wizytę u optometrysty i ortoptystki.',
+    'Optyk i salon optyczny w centrum Poznania. Badanie wzroku i badanie optometryczne, ortoptyka i terapia widzenia, stylowe okulary, dobór opraw i soczewek okularowych.',
   locale: 'pl_PL',
   language: 'pl',
   url: 'https://www.optic-cafe.pl',

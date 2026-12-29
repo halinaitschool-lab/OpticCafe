@@ -14,7 +14,6 @@
 .hero-text-2:hover,
 .contact-text-3:hover,
 .footer-legal__meta a:hover {
-  opacity: 0.55;
-  color: red;
+  color: var(--color-gold, #aa7a3c);
   text-decoration: none;
 }

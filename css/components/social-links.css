@@ -22,8 +22,7 @@
 }
 
 .social-links__item:hover {
-  opacity: 0.55;
-  color: red;
+  color: var(--color-gold, #aa7a3c);
 }
 
 .social-links__item .icon-svg {
